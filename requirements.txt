@@ -1,0 +1,5 @@
+python-dotenv
+scapy
+numpy
+scikit-learn
+requests

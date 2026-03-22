@@ -1,3 +1,15 @@
+#My Environment Specific
+captures/raw/*
+captures/parsed/*
+captures/logs/*
+
+!captures/raw/.gitkeep
+!captures/parsed/.gitkeep
+!captures/logs/.gitkeep
+
+*.pcap
+*.pcapng
+*.json
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
